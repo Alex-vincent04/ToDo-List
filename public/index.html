@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>To-Do — Login</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="container" id="authContainer">
+    <div id="loginCard" class="card">
+      <h1>Welcome Back</h1>
+      <input id="loginUsername" placeholder="Username" />
+      <input id="loginPassword" type="password" placeholder="Password" />
+      <button id="loginBtn" class="btn">Login</button>
+      <p class="muted">Don't have an account? <a id="showRegister" href="#">Register</a></p>
+    </div>
+
+    <div id="registerCard" class="card" style="display:none;">
+      <h1>Create Account</h1>
+      <input id="regUsername" placeholder="Username" />
+      <input id="regPassword" type="password" placeholder="Password" />
+      <button id="regBtn" class="btn">Register</button>
+      <p class="muted">Already have an account? <a id="showLogin" href="#">Login</a></p>
+    </div>
+  </div>
+
+  <div class="container" id="todoContainer" style="display:none;">
+    <div class="topBar">
+      <h1 id="greet">My To-Do</h1>
+      <button id="logoutBtn" class="small ghost">Logout</button>
+    </div>
+
+    <div class="input-group">
+      <input id="taskInput" placeholder="Add a new task..." />
+      <button id="addBtn" class="btn add">+</button>
+    </div>
+
+    <ul id="taskList"></ul>
+  </div>
+
+<script src="/script.js"></script>
+</body>
+</html>
